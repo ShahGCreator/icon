@@ -14,7 +14,7 @@
 
 **A lightweight, zero-authentication icon API for Free Fire items — watermark-free and CDN-powered.**
 
-<sub>Maintained by <a href="https://github.com/ShahGCreator"><strong>Shah G Creator</strong></a></sub>
+**<sub>Maintained by <a href="https://github.com/ShahGCreator"><strong>Shah G Creator</strong></a></sub>**
 
 <a href="https://github.com/ShahGCreator/ff-item">
   <img src="./banner.jpg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
