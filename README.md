@@ -1,6 +1,6 @@
 <div align="center">
   
-  <img src="./banner.svg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
+  <img src="./banner.jpg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
 
   <br/>
 
