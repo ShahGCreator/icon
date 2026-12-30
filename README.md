@@ -1,8 +1,8 @@
 <div align="center">
   
-  # Free Fire Item icons API
-<!-- <img src="banner.png" width="100%" alt="Free Fire Item Icons API — by Shah G Creator"/> -->
-<br/>
+  <img src="./banner.svg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
+
+  <br/>
 
 [![CDN](https://img.shields.io/badge/CDN-jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)](https://www.jsdelivr.com/)
 [![Format](https://img.shields.io/badge/Format-PNG-00C853?style=for-the-badge&logo=image/png&logoColor=white)](#)
