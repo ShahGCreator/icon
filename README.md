@@ -1,8 +1,6 @@
 <div align="center">
-  
-  <img src="./banner.jpg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
 
-  <br/>
+# Free Fire Item Icons
 
 [![CDN](https://img.shields.io/badge/CDN-jsDelivr-E84D3D?style=for-the-badge&logo=jsdelivr&logoColor=white)](https://www.jsdelivr.com/)
 [![Format](https://img.shields.io/badge/Format-PNG-00C853?style=for-the-badge&logo=image/png&logoColor=white)](#)
@@ -14,11 +12,14 @@
 [![Last Commit](https://img.shields.io/github/last-commit/ShahGCreator/icon?style=flat-square&color=FF7043)](https://github.com/ShahGCreator/icon/commits/main)
 [![Repo Size](https://img.shields.io/github/repo-size/ShahGCreator/icon?style=flat-square&color=26A69A)](#)
 
-**High-quality Free Fire item icons — clean, watermark-free & CDN-powered.**
+**A lightweight, zero-authentication icon API for Free Fire items — watermark-free and CDN-powered.**
 
-**A project by [Shah G Creator](https://github.com/ShahGCreator)**
+<sub>Maintained by <a href="https://github.com/ShahGCreator"><strong>Shah G Creator</strong></a></sub>
 
-[🚀 Quick Start](#-quick-start) • [💻 Code Examples](#-code-examples) • [⚠️ Errors](#-error-handling) • [📄 License](#-license) • [🤝 Contributing](#-contributing)
+<a href="https://github.com/ShahGCreator/ff-item">
+  <img src="./banner.jpg" alt="Free Fire Item Icons by Shah G Creator" width="100%" />
+</a>
+
 
 </div>
 
